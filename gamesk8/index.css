@@ -15,3 +15,12 @@ canvas{
     margin: 0 auto;
 }
 
+@media(max-width:600px){
+    body{
+        padding:5px
+    }
+    canvas{
+        width: 100%;
+        height: auto;
+    }
+}
