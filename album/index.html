@@ -3,10 +3,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.2/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="index.css">
     <title>Sometimes, i wanna be a fish.</title>
-    <img src="cover.jpg">
+    
 </head>
 <body>
-    
+    <div class="album">
+    <div>
+        <img src="cover.jpg" width="400px" height="400px">
+        <audio id='audio'></audio>
+        <div id="song-name">Nome da musica</div>
+        <div id="band-name">nome da banda</div>
+        <div><i class="bi bi-heart"></i></div>
+    </div>
+    <div id = "button-container">
+        <button id="shuffle" class="button"><i class="bi bi-shuffle"></i></button>
+        <button id="previous" class="button button-navigate"><i class="bi bi-skip-start-fill"></i></button>
+        <button id="play" class="button button-biggest"><i class="bi bi-play-circle-fill"></i></button>
+        <button id="next" class="button button-navigate"><i class="bi bi-skip-end-fill"></i></button>
+        <button id="repeat" class="button"><i class="bi bi-repeat"></i></button>
+    </div>
+</div>
+    <script src="./script.js"></script>
 </body>
 </html>
