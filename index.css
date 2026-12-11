@@ -1,0 +1,50 @@
+body {
+    background-color: black;
+}
+h2{
+    color:rgb(151, 163, 174)
+}
+p{
+    padding: 10px;
+    color:aliceblue
+}
+div{
+    color:aliceblue
+}
+a{
+    color: darkcyan;
+}
+.bodyai{
+    display: flex; 
+}
+.ror{
+    display: flex; 
+}
+.kurt{
+    display: flex;
+    justify-content: flex-end;
+    padding: 10px;
+}
+.cross{
+    height: 210px;
+    display: flex;
+    justify-content: flex-end;
+    padding: 10px;
+}
+#cross{
+    filter: invert(100%);
+}
+.gif{
+    padding: 10px;
+}
+#guitar{
+    display: flex;
+    justify-content: flex-end;
+    padding: 10px;
+}
+#song-name{
+    color: darkcyan;
+}
+#band-name{
+    color: darkcyan;
+}
